@@ -1,0 +1,26 @@
+Self-hosted original site fonts
+Retrieved: 2026-12-16T17:20:54.284604+00:00
+Google Fonts CSS: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&family=Libre+Caslon+Display&display=swap
+
+dm-sans-normal-latin-ext-c55bbe7a.woff2
+  Source: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2
+  SHA-256: 219b02c7d8884817d3d6ad4c8771f2c000ce4c5669a67ef4e2e5617ffa25c4cc
+  Family: DM Sans; weights 400, 450, 500, 550, 600, 650, 700, 750, 800; subset latin-ext
+
+dm-sans-normal-latin-54dbf8a8.woff2
+  Source: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2
+  SHA-256: 468d56b6b25b05b70190b6c233d773f6f1770e8579827ce022a57f03fa8002fb
+  Family: DM Sans; weights 400, 450, 500, 550, 600, 650, 700, 750, 800; subset latin
+
+libre-caslon-display-normal-latin-ext-47713945.woff2
+  Source: https://fonts.gstatic.com/s/librecaslondisplay/v18/TuGOUUFxWphYQ6YI6q9Xp61FQzxDRKmzr1lYfxlPCz4c3AU.woff2
+  SHA-256: d08b4179b02dbe412f177c75ae8852d443c4e2445d519d54ae2c80a02f57ba46
+  Family: Libre Caslon Display; weights 400; subset latin-ext
+
+libre-caslon-display-normal-latin-283f6cee.woff2
+  Source: https://fonts.gstatic.com/s/librecaslondisplay/v18/TuGOUUFxWphYQ6YI6q9Xp61FQzxDRKmzr1lWfxlPCz4c.woff2
+  SHA-256: d7157ad1851673258b7bf8b9d16654e90ca5f2d687aa0c71506d83266e0a20a2
+  Family: Libre Caslon Display; weights 400; subset latin
+
+License OFL-dm-sans.txt: https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt
+License OFL-libre-caslon-display.txt: https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslondisplay/OFL.txt

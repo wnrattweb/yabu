@@ -23,7 +23,7 @@
     let attempt = 0;
     const originalPath = img.dataset.asset;
     const candidates = originalPath ? [
-      `https://yabu.com.tr/${originalPath}`,
+      `https://yabu.tr/${originalPath}`,
       `https://yabuinvest.com/${originalPath}`
     ].filter((url, i, list) => url !== img.src && list.indexOf(url) === i) : [];
     function fail() {
@@ -254,6 +254,10 @@
     // file:// previews lack the HTTP referrer required by some YouTube embeds.
     if (config.preview) {
       window.open(`https://www.youtube.com/watch?v=${videoId}`, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    if (!window.SitePrivacy || !window.SitePrivacy.allowed('external')) {
+      window.SitePrivacy?.open();
       return;
     }
     const iframe = document.createElement('iframe');

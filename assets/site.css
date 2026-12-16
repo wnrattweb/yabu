@@ -339,3 +339,8 @@ img.asset-unavailable{visibility:hidden}
 .noscript-films{display:flex;flex-wrap:wrap;gap:16px;padding-block:20px;font-size:12px;text-decoration:underline}
 
 @media(max-width:1060px){html:not(.js) .mobile-menu[hidden]{display:block!important}html:not(.js) .menu-button{display:none!important}}
+
+/* Destination guide for visitors to our regional brands. */
+.location-guide{margin-top:18px;color:var(--muted);font-size:12px;line-height:1.8}
+.location-guide a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.location-guide a:hover{text-decoration-thickness:2px}
